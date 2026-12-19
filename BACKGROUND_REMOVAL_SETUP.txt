@@ -1,0 +1,14 @@
+BACKGROUND REMOVAL SETUP
+========================
+
+1) Install project requirements in the same Python environment used by Streamlit:
+   python -m pip install -r requirements.txt
+
+2) The first Remove Background run downloads the U2Net model. Internet access is
+   required for this first download. Later runs can use the cached model offline.
+
+3) Remove Background is intentionally a Serial-only personal utility. It processes
+   the complete image at once to preserve subject context and edge quality.
+   It is not included in the course Serial-vs-Parallel performance comparison.
+
+4) The result is an RGBA image with transparency and downloads as PNG.
